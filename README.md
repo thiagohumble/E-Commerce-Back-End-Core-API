@@ -55,6 +55,6 @@ Construir uma **API RESTful de E-Commerce** com **Spring Boot** que sirva de Bac
 ### 💻 Ambiente de Desenvolvimento (Setup)
 
 * **OS:** Windows + WSL 2 (Ubuntu)
-* **IDE:** IntelliJ IDEA Community / VS Code
+* **IDE:** IntelliJ IDEA Community / Sublime Text 4
 * **Runtime:** Java JDK 21 (gerenciado via SDKMAN!)
 * **Build Tool:** Maven / Gradle
